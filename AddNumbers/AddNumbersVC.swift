@@ -21,13 +21,7 @@ class AddNumbersVC: UIViewController {
     
     // MARK: Business Logic Functions
     @IBAction func addNumbersButtonPressed(_ sender: Any) {
-        guard let firstNumberString = firstNumberTF.text else {
-            sumResultLabel.text = "First number empty"
-            return
-        }
-        
-        guard let secondNumberString = secondNumberTF.text else {
-            sumResultLabel.text = "Second number empty"
+        guard let firstNumberString = firstNumberTF.text, let secondNumberString = secondNumberTF.text else {
             return
         }
         
